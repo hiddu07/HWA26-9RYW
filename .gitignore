@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Flutter and Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+
+# Android / Gradle
+.gradle/
+**/build/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
